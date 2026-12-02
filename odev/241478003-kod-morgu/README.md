@@ -77,6 +77,7 @@ Kendi sesinle değiştirmek istersen aynı yola aynı adla yeni bir `.mp4` koyma
 ## Demo Video
 
 - 60–90 sn demo: **https://youtu.be/GeBrA78JbXE**
+- https://github.com/merve-ciltepe/repli-qa/blob/main/odev/241478003-kod-morgu/README.md
 
 ## AI Ajan Beyanı
 
