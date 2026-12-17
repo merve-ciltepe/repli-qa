@@ -147,10 +147,17 @@ def _make_response(
 TITLE_STOPWORDS = {"yardim", "aninda", "durumunda", "ilkyardim", "belirtileri", "nedir", "nasil", "sicak"}
 BABY_TERMS = ("bebek", "bebegim", "yenidogan", "0-1 yas", "1 yas")
 ADULT_ONLY_IDS = {"HEIMLICH_YETISKIN_01", "CPR_YETISKIN_01"}
+INFLECTION_RULES: dict[str, list[tuple[str, int]]] = {
+    "BAYILMA_01": [(r"\bbayil", 2)],
+    "BURUN_KANAMASI_01": [(r"\bburnu|\bburun", 2), (r"\bkanam", 1)],
+    "GOZE_CISIM_01": [(r"\bgoz", 2), (r"\bcapag|\bcapak", 2)],
+    "KOMA_POZISYONU_01": [(r"\byan\s+(?:mi\s+)?yat", 3), (r"\bkoma\b", 2)],
+    "BEBEK_TIKANMA_01": [(r"\b(?:bogul|tikan|nefes)", 2)],
+}
 
 
 def _score_keywords(q_norm: str, catalog: dict[str, dict]) -> list[tuple[int, str]]:
-    """Katalogdaki tags + title üzerinden deterministik eşleşme skoru üretir."""
+    """Katalogdaki tags + title + Türkçe ek kökleri üzerinden deterministik eşleşme skoru üretir."""
     has_baby = any(b in q_norm for b in BABY_TERMS)
     scores: list[tuple[int, str]] = []
     for cid, item in catalog.items():
@@ -166,6 +173,11 @@ def _score_keywords(q_norm: str, catalog: dict[str, dict]) -> list[tuple[int, st
         for word in title_norm.split():
             if len(word) >= 5 and word not in TITLE_STOPWORDS and _kw_pattern(word).search(q_norm):
                 score += 1
+        for pat, pts in INFLECTION_RULES.get(cid, []):
+            if cid == "BEBEK_TIKANMA_01" and not has_baby:
+                continue
+            if re.search(pat, q_norm):
+                score += pts
         if score > 0:
             scores.append((score, cid))
     scores.sort(reverse=True)
@@ -264,8 +276,11 @@ def route(
         )
 
     kw_scores = _score_keywords(q_norm, catalog)
-    # Yalnızca tek bir klibin anahtar kelimeleriyle güçlü eşleşme varsa LLM'e gitmeden keyword
-    if len(kw_scores) == 1 and kw_scores[0][0] >= 2:
+    # Tek aday güçlü eşleştiyse veya en iyi aday ikinci adaydan en az 2 puan öndeyse -> keyword
+    if kw_scores and (
+        (len(kw_scores) == 1 and kw_scores[0][0] >= 2)
+        or (len(kw_scores) > 1 and kw_scores[0][0] >= 3 and kw_scores[0][0] >= kw_scores[1][0] + 2)
+    ):
         best_cid = kw_scores[0][1]
         return _make_response(
             best_cid,
