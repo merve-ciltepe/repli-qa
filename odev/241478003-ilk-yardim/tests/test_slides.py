@@ -11,7 +11,6 @@ CATALOG_PATH = ROOT / "catalog.json"
 EVAL_REPORT_PATH = ROOT / "eval_report.md"
 
 
-@pytest.mark.xfail(strict=True, reason="TDD red: tools/build_slides.py henüz yazılmadı")
 def test_slide_count_matches_catalog():
     from tools.build_slides import build_slides
 
@@ -21,7 +20,6 @@ def test_slide_count_matches_catalog():
     assert len(clip_markers) == len(catalog)
 
 
-@pytest.mark.xfail(strict=True, reason="TDD red: tools/build_slides.py henüz yazılmadı")
 def test_slide_urls_and_titles_exist_in_catalog():
     from tools.build_slides import build_slides
 
@@ -39,7 +37,6 @@ def test_slide_urls_and_titles_exist_in_catalog():
         assert catalog[cid]["source_url"] in sec
 
 
-@pytest.mark.xfail(strict=True, reason="TDD red: tools/build_slides.py henüz yazılmadı")
 def test_build_slides_deterministic():
     from tools.build_slides import build_slides
 
@@ -48,7 +45,6 @@ def test_build_slides_deterministic():
     assert first == second
 
 
-@pytest.mark.xfail(strict=True, reason="TDD red: tools/build_slides.py henüz yazılmadı")
 def test_eval_numbers_match_report():
     from tools.build_slides import build_slides, parse_eval_report
 

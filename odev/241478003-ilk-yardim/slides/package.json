@@ -1,0 +1,13 @@
+{
+  "name": "ilk-yardim-slides",
+  "private": true,
+  "scripts": {
+    "slides:dev": "slidev slides.md",
+    "slides:build": "python ../tools/build_slides.py && slidev build slides.md --base /slides/ --out dist && slidev export slides.md --output ilk-yardim-sunum.pdf --executable-path \"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\""
+  },
+  "dependencies": {
+    "@slidev/cli": "^51.0.0",
+    "@slidev/theme-default": "^0.25.0",
+    "playwright-chromium": "^1.50.0"
+  }
+}

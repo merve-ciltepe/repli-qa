@@ -5,3 +5,6 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+slides/node_modules/
+slides/.slidev/
+

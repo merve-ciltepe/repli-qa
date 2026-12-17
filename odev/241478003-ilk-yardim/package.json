@@ -1,0 +1,7 @@
+{
+  "name": "ilk-yardim-repli-qa",
+  "private": true,
+  "scripts": {
+    "slides:build": "npm --prefix slides run slides:build"
+  }
+}
