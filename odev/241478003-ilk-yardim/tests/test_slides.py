@@ -62,3 +62,18 @@ def test_all_clip_cards_exist():
     for item in catalog:
         card_path = cards_dir / f"{item['clip_id']}.png"
         assert card_path.is_file() and card_path.stat().st_size > 0
+
+
+@pytest.mark.xfail(strict=True, reason="TDD red: kart düzeni (3 madde, kırmızı 112 şeridi, gri alt satır) henüz güncellenmedi")
+def test_clip_slide_card_layout_and_max_three_bullets():
+    from tools.build_slides import build_slides
+
+    md = build_slides()
+    sections = re.split(r"(?=<!--\s*clip_id:\s*[A-Za-z0-9_-]+\s*-->)", md)
+    clip_sections = [s for s in sections if s.lstrip().startswith("<!-- clip_id:")]
+    assert len(clip_sections) >= 21
+    for sec in clip_sections:
+        assert "Ciddi durumda 112'yi ara" in sec
+        bullets = [ln for ln in sec.splitlines() if ln.strip().startswith("- ")]
+        assert 1 <= len(bullets) <= 3
+        assert "text-gray-" in sec or "text-xs" in sec
