@@ -244,7 +244,6 @@ def test_q01_eating_heimlich_not_offtopic():
     assert res["fallback"] is False
 
 
-@pytest.mark.xfail(strict=True, reason="TDD red: ThreadPoolExecutor wait=True nedeniyle 2100 ms aşılıyor")
 def test_slow_llm_respects_total_2100ms_budget():
     import time
     from src.router import route

@@ -315,11 +315,12 @@ def route(
             t0,
         )
 
-    caller = llm_fn or (lambda q, cands: call_gemini_flash(q, cands, api_key=api_key, timeout_ms=timeout_ms))
+    budget_s = min(max(0.1, timeout_ms / 1000.0), 1.85)
+    caller = llm_fn or (lambda q, cands: call_gemini_flash(q, cands, api_key=api_key, timeout_ms=int(budget_s * 1000)))
+    pool = concurrent.futures.ThreadPoolExecutor(max_workers=1)
     try:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=1) as pool:
-            fut = pool.submit(caller, raw, candidates)
-            llm_res = fut.result(timeout=max(0.1, timeout_ms / 1000.0))
+        fut = pool.submit(caller, raw, candidates)
+        llm_res = fut.result(timeout=budget_s)
     except Exception as exc:
         err_label = f"HTTP {exc.code}" if isinstance(exc, urllib.error.HTTPError) else type(exc).__name__
         print(f"[router] LLM hatası: {err_label} - {exc}", file=sys.stderr)
@@ -339,6 +340,8 @@ def route(
             "fallback",
             t0,
         )
+    finally:
+        pool.shutdown(wait=False, cancel_futures=True)
 
     chosen_id = (llm_res or {}).get("clip_id", "")
     if chosen_id not in valid_ids:
