@@ -31,275 +31,450 @@ flowchart LR
 ---
 
 <!-- clip_id: HEIMLICH_YETISKIN_01 -->
-## Yetişkinlerde Heimlich Manevrası (Tam Tıkanma)
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `HEIMLICH_YETISKIN_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `C70aZ9zG73c`
-- **Aralık:** `0s – 28s` (28 sn)
-- **Etiketler:** `heimlich`, `boğulma`, `tıkanma`, `yabancı cisim`, `yetişkin`, `nefes alamıyor`
-- **Kaynak:** [https://www.youtube.com/watch?v=C70aZ9zG73c](https://www.youtube.com/watch?v=C70aZ9zG73c)
+# Yetişkinlerde Heimlich Manevrası (Tam Tıkanma)
 
-> Yetişkinlerde tam hava yolu tıkanıklığında hasta öne eğilip göğsü desteklenir, 5 kez sırtına süpürür tarzda vurulur; açılmazsa arkadan sarılarak göbek ile göğüs kemiği arasına yumrukla 5 kez arkaya-yukarı Heimlich karın basısı dönüşümlü uygulanır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Yetişkinlerde tam hava yolu tıkanıklığında hasta öne eğilip göğsü desteklenir, 5 kez sırtına süpürür tarzda vurulur
+- açılmazsa arkadan sarılarak göbek ile göğüs kemiği arasına yumrukla 5 kez arkaya-yukarı Heimlich karın basısı dönüşümlü uygulanır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>HEIMLICH_YETISKIN_01</code> · Video ID: <code>C70aZ9zG73c</code> (0s–28s, 28 sn) · elle doğrulandı</span><span>Etiketler: heimlich, boğulma, tıkanma, yabancı cisim, yetişkin · <a href="https://www.youtube.com/watch?v=C70aZ9zG73c">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: BEBEK_TIKANMA_01 -->
-## 0-1 Yaş Bebeklerde Tam Tıkanmada İlk Yardım
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `BEBEK_TIKANMA_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `xg3NfXVpFI4`
-- **Aralık:** `0s – 59s` (59 sn)
-- **Etiketler:** `bebek`, `hava yolu tıkanması`, `boğulma`, `0-1 yaş`, `sırt vurusu`, `göğüs basısı`
-- **Kaynak:** [https://www.youtube.com/watch?v=xg3NfXVpFI4](https://www.youtube.com/watch?v=xg3NfXVpFI4)
+# 0-1 Yaş Bebeklerde Tam Tıkanmada İlk Yardım
 
-> Bebek kol üzerine yüzüstü ve başı gövdeden aşağıda tutulur, el bileğinin iç kısmıyla kürek kemikleri arasına 5 kez hafifçe vurulur; baş kavranarak sırtüstü çevrilir, 5 kez iki parmakla göğüs kemiği alt kısmından baskı uygulanır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Bebek kol üzerine yüzüstü ve başı gövdeden aşağıda tutulur, el bileğinin iç kısmıyla kürek kemikleri arasına 5 kez hafifçe vurulur
+- baş kavranarak sırtüstü çevrilir, 5 kez iki parmakla göğüs kemiği alt kısmından baskı uygulanır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>BEBEK_TIKANMA_01</code> · Video ID: <code>xg3NfXVpFI4</code> (0s–59s, 59 sn) · elle doğrulandı</span><span>Etiketler: bebek, hava yolu tıkanması, boğulma, 0-1 yaş, sırt vurusu · <a href="https://www.youtube.com/watch?v=xg3NfXVpFI4">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: CPR_YETISKIN_01 -->
-## Yetişkinlerde Temel Yaşam Desteği (Kalp Masajı / CPR)
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `CPR_YETISKIN_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `pXt_Rc7HOAg`
-- **Aralık:** `45s – 105s` (60 sn)
-- **Etiketler:** `kalp masajı`, `cpr`, `temel yaşam desteği`, `solunum yok`, `kalp durması`, `göğüs basısı`
-- **Kaynak:** [https://www.youtube.com/watch?v=pXt_Rc7HOAg](https://www.youtube.com/watch?v=pXt_Rc7HOAg)
+# Yetişkinlerde Temel Yaşam Desteği (Kalp Masajı / CPR)
 
-> Sert zemine sırtüstü yatırılıp bilinç ve 10 saniye bak-dinle-hisset solunum kontrolü yapılır; solunum yoksa 112 aratılır, dakikada 100 bası hızıyla göğüs kemiği 5 cm çökecek şekilde 30 göğüs basısı ve suni solunum uygulanır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Sert zemine sırtüstü yatırılıp bilinç ve 10 saniye bak-dinle-hisset solunum kontrolü yapılır
+- solunum yoksa 112 aratılır, dakikada 100 bası hızıyla göğüs kemiği 5 cm çökecek şekilde 30 göğüs basısı ve suni solunum uygulanır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>CPR_YETISKIN_01</code> · Video ID: <code>pXt_Rc7HOAg</code> (45s–105s, 60 sn) · elle doğrulandı</span><span>Etiketler: kalp masajı, cpr, temel yaşam desteği, solunum yok, kalp durması · <a href="https://www.youtube.com/watch?v=pXt_Rc7HOAg">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: -QyeQ0DKdek -->
-## Bayılmalarda İlk Yardım
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `-QyeQ0DKdek` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `-QyeQ0DKdek`
-- **Aralık:** `0s – 45s` (45 sn)
-- **Etiketler:** `bayılma`, `baş dönmesi`, `şok pozisyonu`, `bacak kaldırma`, `bilinç`
-- **Kaynak:** [https://www.youtube.com/watch?v=-QyeQ0DKdek](https://www.youtube.com/watch?v=-QyeQ0DKdek)
+# Bayılmalarda İlk Yardım
 
-> Omuzlarından hafifçe sarsarak seslenilip bilinç kontrol edilir; hasta sırtüstü yatırılır, bacakları yaklaşık 30 cm yukarı kaldırılır, sıkan kıyafetler gevşetilir, ortam havalandırılır, yiyecek veya içecek verilmez.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Omuzlarından hafifçe sarsarak seslenilip bilinç kontrol edilir
+- hasta sırtüstü yatırılır, bacakları yaklaşık 30 cm yukarı kaldırılır, sıkan kıyafetler gevşetilir, ortam havalandırılır, yiyecek veya içecek verilmez
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>-QyeQ0DKdek</code> · Video ID: <code>-QyeQ0DKdek</code> (0s–45s, 45 sn) · elle doğrulandı</span><span>Etiketler: bayılma, baş dönmesi, şok pozisyonu, bacak kaldırma, bilinç · <a href="https://www.youtube.com/watch?v=-QyeQ0DKdek">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: BURUN_KANAMASI_01 -->
-## Burun Kanaması Anında İlk Yardım
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `BURUN_KANAMASI_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `7GRn5zeajkQ`
-- **Aralık:** `20s – 30s` (10 sn)
-- **Etiketler:** `burun kanaması`, `burun`, `kanama`, `burun sıkma`
-- **Kaynak:** [https://www.youtube.com/watch?v=7GRn5zeajkQ](https://www.youtube.com/watch?v=7GRn5zeajkQ)
+# Burun Kanaması Anında İlk Yardım
 
-> Burun kanatları iki parmakla 5 dakika sıkılır, kanama durmuyorsa en yakın sağlık kuruluşuna sevki sağlanır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Burun kanatları iki parmakla 5 dakika sıkılır
+- kanama durmuyorsa en yakın sağlık kuruluşuna sevki sağlanır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>BURUN_KANAMASI_01</code> · Video ID: <code>7GRn5zeajkQ</code> (20s–30s, 10 sn) · elle doğrulandı</span><span>Etiketler: burun kanaması, burun, kanama, burun sıkma · <a href="https://www.youtube.com/watch?v=7GRn5zeajkQ">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: YANIK_01 -->
-## Yanıkta İlk Yardım
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `YANIK_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `qCg8nJUCnUA`
-- **Aralık:** `55s – 91s` (36 sn)
-- **Etiketler:** `yanık`, `yaktım`, `yandı`, `yandım`, `haşlandı`, `haşlanma`, `kaynar su`, `sıcak su`, `ütü`, `ocak`, `soğuk su`, `su toplaması`, `alev yanığı`
-- **Kaynak:** [https://www.youtube.com/watch?v=qCg8nJUCnUA](https://www.youtube.com/watch?v=qCg8nJUCnUA)
+# Yanıkta İlk Yardım
 
-> Yanık bölge en az 20 dakika yumuşak akan soğuk çeşme suyu altında tutulur, yüzük ve bilezik çıkarılır, su toplamış yerler patlatılmaz, merhem veya ilaç sürülmez, 112'den yardım istenir.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Yanık bölge en az 20 dakika yumuşak akan soğuk çeşme suyu altında tutulur
+- yüzük ve bilezik çıkarılır
+- su toplamış yerler patlatılmaz, merhem veya ilaç sürülmez, 112'den yardım istenir
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>YANIK_01</code> · Video ID: <code>qCg8nJUCnUA</code> (55s–91s, 36 sn) · elle doğrulandı</span><span>Etiketler: yanık, yaktım, yandı, yandım, haşlandı · <a href="https://www.youtube.com/watch?v=qCg8nJUCnUA">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: DIS_KANAMA_01 -->
-## Dış Kanama Anında İlk Yardım
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `DIS_KANAMA_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `tUrZGH1c1Pg`
-- **Aralık:** `28s – 53s` (25 sn)
-- **Etiketler:** `dış kanama`, `kanama`, `kesik`, `bası`, `bandaj`, `yara`
-- **Kaynak:** [https://www.youtube.com/watch?v=tUrZGH1c1Pg](https://www.youtube.com/watch?v=tUrZGH1c1Pg)
+# Dış Kanama Anında İlk Yardım
 
-> Yaralı sakinleştirilip sırtüstü yatırılır, 112 aranır, kanayan yara üzerine temiz bezle bastırılır, durmazsa ikinci bez konup bandajla basınç uygulanır, kanayan bölge yukarı kaldırılır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Yaralı sakinleştirilip sırtüstü yatırılır
+- 112 aranır
+- kanayan yara üzerine temiz bezle bastırılır, durmazsa ikinci bez konup bandajla basınç uygulanır, kanayan bölge yukarı kaldırılır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>DIS_KANAMA_01</code> · Video ID: <code>tUrZGH1c1Pg</code> (28s–53s, 25 sn) · elle doğrulandı</span><span>Etiketler: dış kanama, kanama, kesik, bası, bandaj · <a href="https://www.youtube.com/watch?v=tUrZGH1c1Pg">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: KIRIK_CIKIK_01 -->
-## Kırık ve Çıkık Anında İlk Yardım
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `KIRIK_CIKIK_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `zPizGkqD1JI`
-- **Aralık:** `32s – 65s` (33 sn)
-- **Etiketler:** `kırık`, `çıkık`, `atel`, `sabitleme`, `kemik`, `kol kırığı`, `bacak kırığı`
-- **Kaynak:** [https://www.youtube.com/watch?v=zPizGkqD1JI](https://www.youtube.com/watch?v=zPizGkqD1JI)
+# Kırık ve Çıkık Anında İlk Yardım
 
-> Kişi hareket ettirilmez, yüzük ve saat çıkarılır, sopa, karton veya tahta gibi sert malzemelerle alt ve üst eklemleri içine alacak şekilde sabitlenir, parmaklar renk ve ısı kontrolü için açık bırakılır, 112 aranır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Kişi hareket ettirilmez
+- yüzük ve saat çıkarılır
+- sopa, karton veya tahta gibi sert malzemelerle alt ve üst eklemleri içine alacak şekilde sabitlenir, parmaklar renk ve ısı kontrolü için açık bırakılır, 112 aranır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>KIRIK_CIKIK_01</code> · Video ID: <code>zPizGkqD1JI</code> (32s–65s, 33 sn) · elle doğrulandı</span><span>Etiketler: kırık, çıkık, atel, sabitleme, kemik · <a href="https://www.youtube.com/watch?v=zPizGkqD1JI">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: BURKULMA_01 -->
-## Burkulmalarda İlk Yardım ve Belirtileri
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `BURKULMA_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `U1mT3P8snrM`
-- **Aralık:** `486s – 539s` (53 sn)
-- **Etiketler:** `burkulma`, `ayak bileği`, `eklem`, `şişlik`, `incinme`
-- **Kaynak:** [https://www.youtube.com/watch?v=U1mT3P8snrM](https://www.youtube.com/watch?v=U1mT3P8snrM)
+# Burkulmalarda İlk Yardım ve Belirtileri
 
-> Burkulma eklem yüzeylerinin anlık olarak ayrılmasıdır; burkulan bölgede ağrı, kızarıklık, şişlik ve geçici işlev kaybı görülür, bölge sabitlenip soğuk uygulanır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Burkulma eklem yüzeylerinin anlık olarak ayrılmasıdır
+- burkulan bölgede ağrı, kızarıklık, şişlik ve geçici işlev kaybı görülür, bölge sabitlenip soğuk uygulanır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>BURKULMA_01</code> · Video ID: <code>U1mT3P8snrM</code> (486s–539s, 53 sn) · elle doğrulandı</span><span>Etiketler: burkulma, ayak bileği, eklem, şişlik, incinme · <a href="https://www.youtube.com/watch?v=U1mT3P8snrM">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: SARA_NOBETI_01 -->
-## Sara (Epilepsi) Nöbetinde İlk Yardım
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `SARA_NOBETI_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `tUrZGH1c1Pg`
-- **Aralık:** `0s – 28s` (28 sn)
-- **Etiketler:** `sara`, `epilepsi`, `nöbet`, `kasılma`, `havale`
-- **Kaynak:** [https://www.youtube.com/watch?v=tUrZGH1c1Pg](https://www.youtube.com/watch?v=tUrZGH1c1Pg)
+# Sara (Epilepsi) Nöbetinde İlk Yardım
 
-> Güvenlik önlemleri alınır, kriz kendi sürecine bırakılır, hasta bağlanmaz, kilitlenmiş çene açılmaya çalışılmaz, soğan veya kolonya gibi madde kullanılmaz, sıkan giysiler gevşetilir, 112 aranır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Güvenlik önlemleri alınır
+- kriz kendi sürecine bırakılır
+- hasta bağlanmaz, kilitlenmiş çene açılmaya çalışılmaz, soğan veya kolonya gibi madde kullanılmaz, sıkan giysiler gevşetilir, 112 aranır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>SARA_NOBETI_01</code> · Video ID: <code>tUrZGH1c1Pg</code> (0s–28s, 28 sn) · elle doğrulandı</span><span>Etiketler: sara, epilepsi, nöbet, kasılma, havale · <a href="https://www.youtube.com/watch?v=tUrZGH1c1Pg">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: ARI_SOKMASI_01 -->
-## Arı Sokması Durumunda İlk Yardım
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `ARI_SOKMASI_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `hbALE9Cx6jc`
-- **Aralık:** `45s – 74s` (29 sn)
-- **Etiketler:** `arı sokması`, `böcek sokması`, `iğne`, `alerji`, `buz`
-- **Kaynak:** [https://www.youtube.com/watch?v=hbALE9Cx6jc](https://www.youtube.com/watch?v=hbALE9Cx6jc)
+# Arı Sokması Durumunda İlk Yardım
 
-> Yaralı bölge yıkanır, deriden görülüyorsa arının iğnesi çıkarılır, soğuk uygulama yapılır; ağızdan sokmuş ve solunumu güçleştiriyorsa buz emmesi sağlanır, boğaz içi sokmalarında ve alerji durumunda 112 aranır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Yaralı bölge yıkanır, deriden görülüyorsa arının iğnesi çıkarılır, soğuk uygulama yapılır
+- ağızdan sokmuş ve solunumu güçleştiriyorsa buz emmesi sağlanır, boğaz içi sokmalarında ve alerji durumunda 112 aranır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>ARI_SOKMASI_01</code> · Video ID: <code>hbALE9Cx6jc</code> (45s–74s, 29 sn) · elle doğrulandı</span><span>Etiketler: arı sokması, böcek sokması, iğne, alerji, buz · <a href="https://www.youtube.com/watch?v=hbALE9Cx6jc">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: KOPEK_ISIRMASI_01 -->
-## Köpek ve Kedi Isırmasında İlk Yardım
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `KOPEK_ISIRMASI_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `zPizGkqD1JI`
-- **Aralık:** `65s – 95s` (30 sn)
-- **Etiketler:** `köpek ısırması`, `kedi ısırması`, `hayvan ısırığı`, `kuduz`, `sabunlu su`
-- **Kaynak:** [https://www.youtube.com/watch?v=zPizGkqD1JI](https://www.youtube.com/watch?v=zPizGkqD1JI)
+# Köpek ve Kedi Isırmasında İlk Yardım
 
-> Kedi veya köpek ısırmasında hafif yaralanmalarda yara 5 dakika süreyle sabun ve soğuk su ile yıkanır, üzeri temiz bezle kapatılır; ciddi yaralanma veya kanamada temiz bezle bası uygulanır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Kedi veya köpek ısırmasında hafif yaralanmalarda yara 5 dakika süreyle sabun ve soğuk su ile yıkanır, üzeri temiz bezle kapatılır
+- ciddi yaralanma veya kanamada temiz bezle bası uygulanır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>KOPEK_ISIRMASI_01</code> · Video ID: <code>zPizGkqD1JI</code> (65s–95s, 30 sn) · elle doğrulandı</span><span>Etiketler: köpek ısırması, kedi ısırması, hayvan ısırığı, kuduz, sabunlu su · <a href="https://www.youtube.com/watch?v=zPizGkqD1JI">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: ZEHIRLENME_01 -->
-## Zehirlenme Anında İlk Yardım
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `ZEHIRLENME_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `qCg8nJUCnUA`
-- **Aralık:** `25s – 52s` (27 sn)
-- **Etiketler:** `zehirlenme`, `ilaç`, `kimyasal`, `kusturma`, `sindirim`
-- **Kaynak:** [https://www.youtube.com/watch?v=qCg8nJUCnUA](https://www.youtube.com/watch?v=qCg8nJUCnUA)
+# Zehirlenme Anında İlk Yardım
 
-> Ağız ve eller su ve sabunla yıkanır, özellikle yakıcı madde alındıysa hasta asla kusturulmaz, bilinç kaybında koma pozisyonu verilip 112 aranır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Ağız ve eller su ve sabunla yıkanır
+- özellikle yakıcı madde alındıysa hasta asla kusturulmaz
+- bilinç kaybında koma pozisyonu verilip 112 aranır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>ZEHIRLENME_01</code> · Video ID: <code>qCg8nJUCnUA</code> (25s–52s, 27 sn) · elle doğrulandı</span><span>Etiketler: zehirlenme, ilaç, kimyasal, kusturma, sindirim · <a href="https://www.youtube.com/watch?v=qCg8nJUCnUA">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: ELEKTRIK_CARPMASI_01 -->
-## Elektrik Çarpmalarında İlk Yardım
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `ELEKTRIK_CARPMASI_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `kM7ofYXjWg8`
-- **Aralık:** `80s – 120s` (40 sn)
-- **Etiketler:** `elektrik çarpması`, `akım`, `sigorta`, `şalter`, `yalıtkan`
-- **Kaynak:** [https://www.youtube.com/watch?v=kM7ofYXjWg8](https://www.youtube.com/watch?v=kM7ofYXjWg8)
+# Elektrik Çarpmalarında İlk Yardım
 
-> Önce ortam güvenliği sağlanır, elektrik akımı kontrol altına alınır ve sigorta devresi kapatılır; kazazedeye çıplak elle dokunulmaz, kalp veya solunum durmuşsa temel yaşam desteğine başlanır ve 112 aranır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Önce ortam güvenliği sağlanır, elektrik akımı kontrol altına alınır ve sigorta devresi kapatılır
+- kazazedeye çıplak elle dokunulmaz, kalp veya solunum durmuşsa temel yaşam desteğine başlanır ve 112 aranır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>ELEKTRIK_CARPMASI_01</code> · Video ID: <code>kM7ofYXjWg8</code> (80s–120s, 40 sn) · elle doğrulandı</span><span>Etiketler: elektrik çarpması, akım, sigorta, şalter, yalıtkan · <a href="https://www.youtube.com/watch?v=kM7ofYXjWg8">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: SUDA_BOGULMA_01 -->
-## Suda Boğulmalarda İlk Yardım
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `SUDA_BOGULMA_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `fLv8D6NH1oU`
-- **Aralık:** `10s – 35s` (25 sn)
-- **Etiketler:** `suda boğulma`, `deniz`, `havuz`, `boğulma`, `solunum`
-- **Kaynak:** [https://www.youtube.com/watch?v=fLv8D6NH1oU](https://www.youtube.com/watch?v=fLv8D6NH1oU)
+# Suda Boğulmalarda İlk Yardım
 
-> Sudan çıkarılan kişide önce bilinç ve solunum değerlendirilir. Bilinç kapalı ama solunum varsa derlenme (koma) pozisyonuna getirilir, sıcak tutmak için üzeri örtülür; solunum yoksa 112 aranıp temel yaşam desteğine başlanır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Sudan çıkarılan kişide önce bilinç ve solunum değerlendirilir
+- Bilinç kapalı ama solunum varsa derlenme (koma) pozisyonuna getirilir, sıcak tutmak için üzeri örtülür
+- solunum yoksa 112 aranıp temel yaşam desteğine başlanır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>SUDA_BOGULMA_01</code> · Video ID: <code>fLv8D6NH1oU</code> (10s–35s, 25 sn) · elle doğrulandı</span><span>Etiketler: suda boğulma, deniz, havuz, boğulma, solunum · <a href="https://www.youtube.com/watch?v=fLv8D6NH1oU">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: GUNES_CARPMASI_01 -->
-## Güneş ve Sıcak Çarpmalarında İlk Yardım
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `GUNES_CARPMASI_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `B-SMUY-gTno`
-- **Aralık:** `128s – 176s` (48 sn)
-- **Etiketler:** `güneş çarpması`, `sıcak çarpması`, `güneş`, `sıcak hava`, `bunaldı`, `yüksek ateş`, `serinletme`, `gölge`
-- **Kaynak:** [https://www.youtube.com/watch?v=B-SMUY-gTno](https://www.youtube.com/watch?v=B-SMUY-gTno)
+# Güneş ve Sıcak Çarpmalarında İlk Yardım
 
-> Kişi gölge ve serin bir ortama alınır, giysileri çıkarılır, ıslak havlu veya bezle vücut sıcaklığı düşürülür; bilinci yerindeyse küçük yudumlarla tuzlu su içirilir, bilinç kaybında 112 aranır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Kişi gölge ve serin bir ortama alınır, giysileri çıkarılır, ıslak havlu veya bezle vücut sıcaklığı düşürülür
+- bilinci yerindeyse küçük yudumlarla tuzlu su içirilir, bilinç kaybında 112 aranır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>GUNES_CARPMASI_01</code> · Video ID: <code>B-SMUY-gTno</code> (128s–176s, 48 sn) · elle doğrulandı</span><span>Etiketler: güneş çarpması, sıcak çarpması, güneş, sıcak hava, bunaldı · <a href="https://www.youtube.com/watch?v=B-SMUY-gTno">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: DONMA_01 -->
-## Donmada İlk Yardım
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `DONMA_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `D0uA444Yvr8`
-- **Aralık:** `38s – 65s` (27 sn)
-- **Etiketler:** `donma`, `soğuk`, `hipotermi`, `buz`, `ılık ortam`
-- **Kaynak:** [https://www.youtube.com/watch?v=D0uA444Yvr8](https://www.youtube.com/watch?v=D0uA444Yvr8)
+# Donmada İlk Yardım
 
-> Hasta ılık bir ortama alınarak soğukla teması kesilir, kuru giysiler giydirilir, bilinci yerindeyse sıcak içecekler verilir, donuk bölge ovulmaz, su toplamış bölgeler patlatılmaz, 112 aranır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Hasta ılık bir ortama alınarak soğukla teması kesilir
+- kuru giysiler giydirilir
+- bilinci yerindeyse sıcak içecekler verilir, donuk bölge ovulmaz, su toplamış bölgeler patlatılmaz, 112 aranır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>DONMA_01</code> · Video ID: <code>D0uA444Yvr8</code> (38s–65s, 27 sn) · elle doğrulandı</span><span>Etiketler: donma, soğuk, hipotermi, buz, ılık ortam · <a href="https://www.youtube.com/watch?v=D0uA444Yvr8">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: GOZE_CISIM_01 -->
-## Göze Yabancı Cisim Kaçması veya Batmasında İlk Yardım
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `GOZE_CISIM_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `tTvRsDrkgKw`
-- **Aralık:** `15s – 70s` (55 sn)
-- **Etiketler:** `göz`, `yabancı cisim`, `toz`, `çapak`, `göze cisim batması`
-- **Kaynak:** [https://www.youtube.com/watch?v=tTvRsDrkgKw](https://www.youtube.com/watch?v=tTvRsDrkgKw)
+# Göze Yabancı Cisim Kaçması veya Batmasında İlk Yardım
 
-> Toz veya kirpik için temiz nemli bezle ışığa çevirip alınmaya çalışılır, göz ovuşturulmaz; metal veya batan cisim varsa asla çıkarılmaz, her iki göz birden kapatılıp göz uzmanı olan hastaneye götürülür.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Toz veya kirpik için temiz nemli bezle ışığa çevirip alınmaya çalışılır, göz ovuşturulmaz
+- metal veya batan cisim varsa asla çıkarılmaz, her iki göz birden kapatılıp göz uzmanı olan hastaneye götürülür
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>GOZE_CISIM_01</code> · Video ID: <code>tTvRsDrkgKw</code> (15s–70s, 55 sn) · elle doğrulandı</span><span>Etiketler: göz, yabancı cisim, toz, çapak, göze cisim batması · <a href="https://www.youtube.com/watch?v=tTvRsDrkgKw">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: KALP_KRIZI_01 -->
-## Kalp Krizi Belirtileri ve Göğüs Ağrısında İlk Yardım
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `KALP_KRIZI_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `UvXhagk0laE`
-- **Aralık:** `62s – 88s` (26 sn)
-- **Etiketler:** `kalp krizi`, `göğüs ağrısı`, `sol kol ağrısı`, `nefes darlığı`, `dinlenme`
-- **Kaynak:** [https://www.youtube.com/watch?v=UvXhagk0laE](https://www.youtube.com/watch?v=UvXhagk0laE)
+# Kalp Krizi Belirtileri ve Göğüs Ağrısında İlk Yardım
 
-> Yaşamsal bulguları kontrol edilir, hemen dinlenmeye alınır ve sakinleştirilir, bilinci açık ve solunumu varsa ayakları uzatılarak oturtulur, kullandığı ilaçları varsa almasına yardım edilir ve 112 ile hastaneye sevki sağlanır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Yaşamsal bulguları kontrol edilir
+- hemen dinlenmeye alınır ve sakinleştirilir
+- bilinci açık ve solunumu varsa ayakları uzatılarak oturtulur, kullandığı ilaçları varsa almasına yardım edilir ve 112 ile hastaneye sevki sağlanır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>KALP_KRIZI_01</code> · Video ID: <code>UvXhagk0laE</code> (62s–88s, 26 sn) · elle doğrulandı</span><span>Etiketler: kalp krizi, göğüs ağrısı, sol kol ağrısı, nefes darlığı, dinlenme · <a href="https://www.youtube.com/watch?v=UvXhagk0laE">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: KOMA_POZISYONU_01 -->
-## Koma (Derlenme) Pozisyonu
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `KOMA_POZISYONU_01` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `XKfk4G5yoEc`
-- **Aralık:** `0s – 59s` (59 sn)
-- **Etiketler:** `koma`, `koma pozisyonu`, `derlenme pozisyonu`, `yan yatış`, `bilinç kapalı`
-- **Kaynak:** [https://www.youtube.com/watch?v=XKfk4G5yoEc](https://www.youtube.com/watch?v=XKfk4G5yoEc)
+# Koma (Derlenme) Pozisyonu
 
-> Bilinci kapalı ancak solunumu olan hastaya solunum yolunun açık kalması için yan yatış (koma / derlenme) pozisyonu verilir.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Bilinci kapalı ancak solunumu olan hastaya solunum yolunun açık kalması için yan yatış (koma / derlenme) pozisyonu verilir
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>KOMA_POZISYONU_01</code> · Video ID: <code>XKfk4G5yoEc</code> (0s–59s, 59 sn) · elle doğrulandı</span><span>Etiketler: koma, koma pozisyonu, derlenme pozisyonu, yan yatış, bilinç kapalı · <a href="https://www.youtube.com/watch?v=XKfk4G5yoEc">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 
 <!-- clip_id: FALLBACK_112 -->
-## 112 Acil Çağrı Merkezi Bilgilendirmesi
+<div class="flex flex-col justify-between h-full py-2">
+<div>
 
-- **clip_id:** `FALLBACK_112` · **Durum:** elle doğrulandı (`verified: true`)
-- **Video ID:** `Y0DT0K7NEt8`
-- **Aralık:** `0s – 45s` (45 sn)
-- **Etiketler:** `112`, `acil`, `ambulans`, `yardım`, `fallback`
-- **Kaynak:** [https://www.youtube.com/watch?v=Y0DT0K7NEt8](https://www.youtube.com/watch?v=Y0DT0K7NEt8)
+# 112 Acil Çağrı Merkezi Bilgilendirmesi
 
-> Ambulans, polis, itfaiye, jandarma, AFAD, orman acil ve sahil güvenlik için tek numara 112'dir; gereksiz meşgul etmeden yalnızca acil durumlarda aranmalıdır.
+<div class="text-xl leading-relaxed mt-6 space-y-3">
+
+- Ambulans, polis, itfaiye, jandarma, AFAD, orman acil ve sahil güvenlik için tek numara 112'dir
+- gereksiz meşgul etmeden yalnızca acil durumlarda aranmalıdır
+
+</div>
+</div>
+<div>
+<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>FALLBACK_112</code> · Video ID: <code>Y0DT0K7NEt8</code> (0s–45s, 45 sn) · elle doğrulandı</span><span>Etiketler: 112, acil, ambulans, yardım, fallback · <a href="https://www.youtube.com/watch?v=Y0DT0K7NEt8">Kaynak</a></span></div>
+</div>
+</div>
 
 ---
 

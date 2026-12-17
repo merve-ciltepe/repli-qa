@@ -52,6 +52,20 @@ def parse_eval_report(path: Path = EVAL_REPORT_PATH) -> dict[str, str]:
     }
 
 
+def _transcript_bullets(transcript: str, max_bullets: int = 3) -> list[str]:
+    """Katalogdaki transcript metnini uydurma eklemeden en fazla 3 kısa maddeye böler."""
+    parts = [p.strip(" .") for p in re.split(r"[.;]+", transcript) if p.strip(" .")]
+    if len(parts) == 1 and len(parts[0]) > 90:
+        comma_parts = [p.strip(" ,.") for p in parts[0].split(",") if p.strip(" ,.")]
+        if len(comma_parts) > 1:
+            parts = comma_parts
+    if len(parts) <= max_bullets:
+        return parts
+    head = parts[: max_bullets - 1]
+    tail = ", ".join(parts[max_bullets - 1 :])
+    return head + [tail]
+
+
 def build_slides(
     catalog_path: Path = CATALOG_PATH,
     eval_report_path: Path = EVAL_REPORT_PATH,
@@ -108,23 +122,31 @@ def build_slides(
     for item in catalog:
         cid = item["clip_id"]
         dur = int(item["end_s"]) - int(item["start_s"])
-        tags = ", ".join(f"`{t}`" for t in item.get("tags", []))
-        verified_badge = "elle doğrulandı (`verified: true`)" if item.get("verified") else "doğrulanmadı"
-        channel_line = f"- **Kanal:** {item['channel']}" if item.get("channel") else f"- **Video ID:** `{item['video_id']}`"
+        tags = ", ".join(item.get("tags", [])[:5])
+        verified_badge = "elle doğrulandı" if item.get("verified") else "doğrulanmadı"
+        bullets = _transcript_bullets(item["transcript"], max_bullets=3)
+        bullet_md = "\n".join(f"- {b}" for b in bullets)
 
         slides.append(
             "\n".join(
                 [
                     f"<!-- clip_id: {cid} -->",
-                    f"## {item['title']}",
+                    '<div class="flex flex-col justify-between h-full py-2">',
+                    "<div>",
                     "",
-                    f"- **clip_id:** `{cid}` · **Durum:** {verified_badge}",
-                    channel_line,
-                    f"- **Aralık:** `{item['start_s']}s – {item['end_s']}s` ({dur} sn)",
-                    f"- **Etiketler:** {tags}",
-                    f"- **Kaynak:** [{item['source_url']}]({item['source_url']})",
+                    f"# {item['title']}",
                     "",
-                    f"> {item['transcript']}",
+                    '<div class="text-xl leading-relaxed mt-6 space-y-3">',
+                    "",
+                    bullet_md,
+                    "",
+                    "</div>",
+                    "</div>",
+                    "<div>",
+                    '<div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112\'yi ara</div>',
+                    f'<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>{cid}</code> · Video ID: <code>{item["video_id"]}</code> ({item["start_s"]}s–{item["end_s"]}s, {dur} sn) · {verified_badge}</span><span>Etiketler: {tags} · <a href="{item["source_url"]}">Kaynak</a></span></div>',
+                    "</div>",
+                    "</div>",
                 ]
             )
         )
