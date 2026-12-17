@@ -52,18 +52,54 @@ def parse_eval_report(path: Path = EVAL_REPORT_PATH) -> dict[str, str]:
     }
 
 
+def _tr_cap(text: str) -> str:
+    if not text:
+        return text
+    first = text[0]
+    if first == "i":
+        return "İ" + text[1:]
+    if first == "ı":
+        return "I" + text[1:]
+    return first.upper() + text[1:]
+
+
+def _split_long_clause(text: str) -> tuple[str, str] | None:
+    mid = len(text) // 2
+    comma_positions = [i for i, ch in enumerate(text) if ch == ","]
+    if comma_positions:
+        best = min(comma_positions, key=lambda i: abs(i - mid))
+        left = text[:best].strip(" ,.")
+        right = text[best + 1 :].strip(" ,.")
+        if left and right:
+            return left, right
+    space_positions = [
+        i
+        for i, ch in enumerate(text)
+        if ch == " " and 20 <= i <= len(text) - 20 and not text[i + 1].isdigit()
+    ]
+    if space_positions:
+        best = min(space_positions, key=lambda i: abs(i - mid))
+        return text[:best].strip(), text[best + 1 :].strip()
+    return None
+
+
 def _transcript_bullets(transcript: str, max_bullets: int = 3) -> list[str]:
-    """Katalogdaki transcript metnini uydurma eklemeden en fazla 3 kısa maddeye böler."""
+    """Katalogdaki transcript metnini uydurma eklemeden en fazla 3 kısa, baş harfi büyük maddeye böler."""
     parts = [p.strip(" .") for p in re.split(r"[.;]+", transcript) if p.strip(" .")]
-    if len(parts) == 1 and len(parts[0]) > 90:
-        comma_parts = [p.strip(" ,.") for p in parts[0].split(",") if p.strip(" ,.")]
-        if len(comma_parts) > 1:
-            parts = comma_parts
-    if len(parts) <= max_bullets:
-        return parts
-    head = parts[: max_bullets - 1]
-    tail = ", ".join(parts[max_bullets - 1 :])
-    return head + [tail]
+    while len(parts) < max_bullets:
+        long_idxs = [i for i, p in enumerate(parts) if len(p) > 80]
+        if not long_idxs:
+            break
+        idx = max(long_idxs, key=lambda i: len(parts[i]))
+        split_res = _split_long_clause(parts[idx])
+        if not split_res:
+            break
+        parts = parts[:idx] + [split_res[0], split_res[1]] + parts[idx + 1 :]
+    if len(parts) > max_bullets:
+        head = parts[: max_bullets - 1]
+        tail = ", ".join(parts[max_bullets - 1 :])
+        parts = head + [tail]
+    return [_tr_cap(p) for p in parts]
 
 
 def build_slides(

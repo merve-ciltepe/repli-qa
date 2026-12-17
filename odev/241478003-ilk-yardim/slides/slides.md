@@ -39,7 +39,8 @@ flowchart LR
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
 - Yetişkinlerde tam hava yolu tıkanıklığında hasta öne eğilip göğsü desteklenir, 5 kez sırtına süpürür tarzda vurulur
-- açılmazsa arkadan sarılarak göbek ile göğüs kemiği arasına yumrukla 5 kez arkaya-yukarı Heimlich karın basısı dönüşümlü uygulanır
+- Açılmazsa arkadan sarılarak göbek ile göğüs kemiği arasına yumrukla 5
+- Kez arkaya-yukarı Heimlich karın basısı dönüşümlü uygulanır
 
 </div>
 </div>
@@ -59,8 +60,9 @@ flowchart LR
 
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
-- Bebek kol üzerine yüzüstü ve başı gövdeden aşağıda tutulur, el bileğinin iç kısmıyla kürek kemikleri arasına 5 kez hafifçe vurulur
-- baş kavranarak sırtüstü çevrilir, 5 kez iki parmakla göğüs kemiği alt kısmından baskı uygulanır
+- Bebek kol üzerine yüzüstü ve başı gövdeden aşağıda tutulur
+- El bileğinin iç kısmıyla kürek kemikleri arasına 5 kez hafifçe vurulur
+- Baş kavranarak sırtüstü çevrilir, 5 kez iki parmakla göğüs kemiği alt kısmından baskı uygulanır
 
 </div>
 </div>
@@ -81,7 +83,8 @@ flowchart LR
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
 - Sert zemine sırtüstü yatırılıp bilinç ve 10 saniye bak-dinle-hisset solunum kontrolü yapılır
-- solunum yoksa 112 aratılır, dakikada 100 bası hızıyla göğüs kemiği 5 cm çökecek şekilde 30 göğüs basısı ve suni solunum uygulanır
+- Solunum yoksa 112 aratılır
+- Dakikada 100 bası hızıyla göğüs kemiği 5 cm çökecek şekilde 30 göğüs basısı ve suni solunum uygulanır
 
 </div>
 </div>
@@ -102,7 +105,8 @@ flowchart LR
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
 - Omuzlarından hafifçe sarsarak seslenilip bilinç kontrol edilir
-- hasta sırtüstü yatırılır, bacakları yaklaşık 30 cm yukarı kaldırılır, sıkan kıyafetler gevşetilir, ortam havalandırılır, yiyecek veya içecek verilmez
+- Hasta sırtüstü yatırılır, bacakları yaklaşık 30 cm yukarı kaldırılır
+- Sıkan kıyafetler gevşetilir, ortam havalandırılır, yiyecek veya içecek verilmez
 
 </div>
 </div>
@@ -123,7 +127,7 @@ flowchart LR
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
 - Burun kanatları iki parmakla 5 dakika sıkılır
-- kanama durmuyorsa en yakın sağlık kuruluşuna sevki sağlanır
+- Kanama durmuyorsa en yakın sağlık kuruluşuna sevki sağlanır
 
 </div>
 </div>
@@ -144,8 +148,8 @@ flowchart LR
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
 - Yanık bölge en az 20 dakika yumuşak akan soğuk çeşme suyu altında tutulur
-- yüzük ve bilezik çıkarılır
-- su toplamış yerler patlatılmaz, merhem veya ilaç sürülmez, 112'den yardım istenir
+- Yüzük ve bilezik çıkarılır
+- Su toplamış yerler patlatılmaz, merhem veya ilaç sürülmez, 112'den yardım istenir
 
 </div>
 </div>
@@ -165,9 +169,9 @@ flowchart LR
 
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
-- Yaralı sakinleştirilip sırtüstü yatırılır
-- 112 aranır
-- kanayan yara üzerine temiz bezle bastırılır, durmazsa ikinci bez konup bandajla basınç uygulanır, kanayan bölge yukarı kaldırılır
+- Yaralı sakinleştirilip sırtüstü yatırılır, 112 aranır
+- Kanayan yara üzerine temiz bezle bastırılır
+- Durmazsa ikinci bez konup bandajla basınç uygulanır, kanayan bölge yukarı kaldırılır
 
 </div>
 </div>
@@ -187,9 +191,9 @@ flowchart LR
 
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
-- Kişi hareket ettirilmez
-- yüzük ve saat çıkarılır
-- sopa, karton veya tahta gibi sert malzemelerle alt ve üst eklemleri içine alacak şekilde sabitlenir, parmaklar renk ve ısı kontrolü için açık bırakılır, 112 aranır
+- Kişi hareket ettirilmez, yüzük ve saat çıkarılır, sopa
+- Karton veya tahta gibi sert malzemelerle alt ve üst eklemleri içine alacak şekilde sabitlenir
+- Parmaklar renk ve ısı kontrolü için açık bırakılır, 112 aranır
 
 </div>
 </div>
@@ -210,7 +214,8 @@ flowchart LR
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
 - Burkulma eklem yüzeylerinin anlık olarak ayrılmasıdır
-- burkulan bölgede ağrı, kızarıklık, şişlik ve geçici işlev kaybı görülür, bölge sabitlenip soğuk uygulanır
+- Burkulan bölgede ağrı, kızarıklık
+- Şişlik ve geçici işlev kaybı görülür, bölge sabitlenip soğuk uygulanır
 
 </div>
 </div>
@@ -230,9 +235,9 @@ flowchart LR
 
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
-- Güvenlik önlemleri alınır
-- kriz kendi sürecine bırakılır
-- hasta bağlanmaz, kilitlenmiş çene açılmaya çalışılmaz, soğan veya kolonya gibi madde kullanılmaz, sıkan giysiler gevşetilir, 112 aranır
+- Güvenlik önlemleri alınır, kriz kendi sürecine bırakılır
+- Hasta bağlanmaz, kilitlenmiş çene açılmaya çalışılmaz
+- Soğan veya kolonya gibi madde kullanılmaz, sıkan giysiler gevşetilir, 112 aranır
 
 </div>
 </div>
@@ -253,7 +258,8 @@ flowchart LR
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
 - Yaralı bölge yıkanır, deriden görülüyorsa arının iğnesi çıkarılır, soğuk uygulama yapılır
-- ağızdan sokmuş ve solunumu güçleştiriyorsa buz emmesi sağlanır, boğaz içi sokmalarında ve alerji durumunda 112 aranır
+- Ağızdan sokmuş ve solunumu güçleştiriyorsa buz emmesi sağlanır
+- Boğaz içi sokmalarında ve alerji durumunda 112 aranır
 
 </div>
 </div>
@@ -273,8 +279,9 @@ flowchart LR
 
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
-- Kedi veya köpek ısırmasında hafif yaralanmalarda yara 5 dakika süreyle sabun ve soğuk su ile yıkanır, üzeri temiz bezle kapatılır
-- ciddi yaralanma veya kanamada temiz bezle bası uygulanır
+- Kedi veya köpek ısırmasında hafif yaralanmalarda yara 5 dakika süreyle sabun ve soğuk su ile yıkanır
+- Üzeri temiz bezle kapatılır
+- Ciddi yaralanma veya kanamada temiz bezle bası uygulanır
 
 </div>
 </div>
@@ -295,8 +302,8 @@ flowchart LR
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
 - Ağız ve eller su ve sabunla yıkanır
-- özellikle yakıcı madde alındıysa hasta asla kusturulmaz
-- bilinç kaybında koma pozisyonu verilip 112 aranır
+- Özellikle yakıcı madde alındıysa hasta asla kusturulmaz
+- Bilinç kaybında koma pozisyonu verilip 112 aranır
 
 </div>
 </div>
@@ -317,7 +324,8 @@ flowchart LR
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
 - Önce ortam güvenliği sağlanır, elektrik akımı kontrol altına alınır ve sigorta devresi kapatılır
-- kazazedeye çıplak elle dokunulmaz, kalp veya solunum durmuşsa temel yaşam desteğine başlanır ve 112 aranır
+- Kazazedeye çıplak elle dokunulmaz
+- Kalp veya solunum durmuşsa temel yaşam desteğine başlanır ve 112 aranır
 
 </div>
 </div>
@@ -339,7 +347,7 @@ flowchart LR
 
 - Sudan çıkarılan kişide önce bilinç ve solunum değerlendirilir
 - Bilinç kapalı ama solunum varsa derlenme (koma) pozisyonuna getirilir, sıcak tutmak için üzeri örtülür
-- solunum yoksa 112 aranıp temel yaşam desteğine başlanır
+- Solunum yoksa 112 aranıp temel yaşam desteğine başlanır
 
 </div>
 </div>
@@ -359,8 +367,9 @@ flowchart LR
 
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
-- Kişi gölge ve serin bir ortama alınır, giysileri çıkarılır, ıslak havlu veya bezle vücut sıcaklığı düşürülür
-- bilinci yerindeyse küçük yudumlarla tuzlu su içirilir, bilinç kaybında 112 aranır
+- Kişi gölge ve serin bir ortama alınır, giysileri çıkarılır
+- Islak havlu veya bezle vücut sıcaklığı düşürülür
+- Bilinci yerindeyse küçük yudumlarla tuzlu su içirilir, bilinç kaybında 112 aranır
 
 </div>
 </div>
@@ -380,9 +389,9 @@ flowchart LR
 
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
-- Hasta ılık bir ortama alınarak soğukla teması kesilir
-- kuru giysiler giydirilir
-- bilinci yerindeyse sıcak içecekler verilir, donuk bölge ovulmaz, su toplamış bölgeler patlatılmaz, 112 aranır
+- Hasta ılık bir ortama alınarak soğukla teması kesilir, kuru giysiler giydirilir
+- Bilinci yerindeyse sıcak içecekler verilir, donuk bölge ovulmaz
+- Su toplamış bölgeler patlatılmaz, 112 aranır
 
 </div>
 </div>
@@ -403,7 +412,8 @@ flowchart LR
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
 - Toz veya kirpik için temiz nemli bezle ışığa çevirip alınmaya çalışılır, göz ovuşturulmaz
-- metal veya batan cisim varsa asla çıkarılmaz, her iki göz birden kapatılıp göz uzmanı olan hastaneye götürülür
+- Metal veya batan cisim varsa asla çıkarılmaz
+- Her iki göz birden kapatılıp göz uzmanı olan hastaneye götürülür
 
 </div>
 </div>
@@ -423,9 +433,9 @@ flowchart LR
 
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
-- Yaşamsal bulguları kontrol edilir
-- hemen dinlenmeye alınır ve sakinleştirilir
-- bilinci açık ve solunumu varsa ayakları uzatılarak oturtulur, kullandığı ilaçları varsa almasına yardım edilir ve 112 ile hastaneye sevki sağlanır
+- Yaşamsal bulguları kontrol edilir, hemen dinlenmeye alınır ve sakinleştirilir
+- Bilinci açık ve solunumu varsa ayakları uzatılarak oturtulur
+- Kullandığı ilaçları varsa almasına yardım edilir ve 112 ile hastaneye sevki sağlanır
 
 </div>
 </div>
@@ -445,7 +455,8 @@ flowchart LR
 
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
-- Bilinci kapalı ancak solunumu olan hastaya solunum yolunun açık kalması için yan yatış (koma / derlenme) pozisyonu verilir
+- Bilinci kapalı ancak solunumu olan hastaya solunum yolunun açık
+- Kalması için yan yatış (koma / derlenme) pozisyonu verilir
 
 </div>
 </div>
@@ -465,8 +476,9 @@ flowchart LR
 
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
-- Ambulans, polis, itfaiye, jandarma, AFAD, orman acil ve sahil güvenlik için tek numara 112'dir
-- gereksiz meşgul etmeden yalnızca acil durumlarda aranmalıdır
+- Ambulans, polis, itfaiye, jandarma, AFAD
+- Orman acil ve sahil güvenlik için tek numara 112'dir
+- Gereksiz meşgul etmeden yalnızca acil durumlarda aranmalıdır
 
 </div>
 </div>
