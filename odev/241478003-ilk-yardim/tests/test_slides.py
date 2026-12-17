@@ -54,3 +54,12 @@ def test_eval_numbers_match_report():
     assert metrics["p95"] in md
     assert metrics["cost"] in md
     assert metrics["kw_top1"] in md
+
+
+@pytest.mark.xfail(strict=True, reason="TDD red: slides/cards/<clip_id>.png henüz üretilmedi")
+def test_all_clip_cards_exist():
+    catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
+    cards_dir = ROOT / "slides" / "cards"
+    for item in catalog:
+        card_path = cards_dir / f"{item['clip_id']}.png"
+        assert card_path.is_file() and card_path.stat().st_size > 0
