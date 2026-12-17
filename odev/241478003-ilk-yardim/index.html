@@ -217,8 +217,20 @@
         <div id="reason-box" class="reason-box">
           <strong>Neden bu klip?</strong> <span id="meta-reason"></span>
         </div>
+        <div id="clip-card-box" style="margin-top:14px; padding-top:14px; border-top:1px solid var(--border);">
+          <div style="font-weight:700; margin-bottom:8px;">Klip kartı</div>
+          <img id="clip-card-img" src="" alt="Programatik klip kartı" style="width:100%; border-radius:10px; border:1px solid var(--border); display:block;" />
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-top:8px; font-size:0.86rem; color:var(--muted);">
+            <span>Bu kart <code>catalog.json</code>'dan kodla üretildi, yapay zekâ yazmadı.</span>
+            <a id="clip-card-download" href="#" download>Kartı indir (PNG) ↓</a>
+          </div>
+        </div>
       </div>
     </section>
+
+    <footer style="text-align:center; margin-top:24px; font-size:0.9rem; color:var(--muted);">
+      <a href="/slides">Tüm kartlar / sunum →</a>
+    </footer>
   </main>
 
   <script src="https://www.youtube.com/iframe_api"></script>
@@ -292,6 +304,12 @@
 
         const rBox = document.getElementById("reason-box");
         rBox.classList.toggle("fallback", Boolean(decision.fallback));
+
+        const cardUrl = `./slides/cards/${encodeURIComponent(clip.clip_id)}.png`;
+        document.getElementById("clip-card-img").src = cardUrl;
+        const dl = document.getElementById("clip-card-download");
+        dl.href = cardUrl;
+        dl.setAttribute("download", `${clip.clip_id}.png`);
 
         playClip(clip);
       } finally {

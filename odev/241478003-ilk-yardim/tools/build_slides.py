@@ -155,6 +155,32 @@ def build_slides(
     return content
 
 
+def map_cards(
+    catalog_path: Path = CATALOG_PATH,
+    raw_dir: Path = ROOT / "slides" / "cards_raw",
+    cards_dir: Path = ROOT / "slides" / "cards",
+) -> int:
+    import shutil
+
+    catalog: list[dict] = json.loads(catalog_path.read_text(encoding="utf-8"))
+    cards_dir.mkdir(parents=True, exist_ok=True)
+    count = 0
+    for idx, item in enumerate(catalog, start=3):
+        src = raw_dir / f"{idx}.png"
+        if src.is_file():
+            shutil.copy2(src, cards_dir / f"{item['clip_id']}.png")
+            count += 1
+    if raw_dir.exists():
+        shutil.rmtree(raw_dir)
+    return count
+
+
 if __name__ == "__main__":
-    build_slides()
-    print(f"Generated {SLIDES_PATH}")
+    import sys
+
+    if "--map-cards" in sys.argv:
+        n = map_cards()
+        print(f"Mapped {n} cards to {ROOT / 'slides' / 'cards'}")
+    else:
+        build_slides()
+        print(f"Generated {SLIDES_PATH}")
