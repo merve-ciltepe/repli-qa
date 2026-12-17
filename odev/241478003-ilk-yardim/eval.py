@@ -7,6 +7,7 @@ import json
 import math
 import sys
 import time
+import urllib.request
 from collections import Counter
 from datetime import date
 from pathlib import Path
@@ -33,7 +34,13 @@ def percentile(values: list[float], p: float) -> float:
     return s[idx]
 
 
-def run_eval(keyword_only: bool = False, dataset_path: Path = GOLDEN_PATH) -> dict:
+def run_eval(
+    keyword_only: bool = False,
+    dataset_path: Path = GOLDEN_PATH,
+    delay_s: float = 1.5,
+    base_url: str | None = None,
+    timeout_ms: int | None = None,
+) -> dict:
     cases = json.loads(dataset_path.read_text(encoding="utf-8"))
     catalog = load_catalog()
     valid_ids = set(catalog.keys())
@@ -42,6 +49,7 @@ def run_eval(keyword_only: bool = False, dataset_path: Path = GOLDEN_PATH) -> di
     invalid_ids = 0
     fallbacks = 0
     layers: Counter[str] = Counter()
+    errors: Counter[str] = Counter()
     latencies: list[float] = []
     total_in_tokens = 0
     total_out_tokens = 0
@@ -54,7 +62,21 @@ def run_eval(keyword_only: bool = False, dataset_path: Path = GOLDEN_PATH) -> di
         LAST_TOKEN_USAGE["input_tokens"] = 0
         LAST_TOKEN_USAGE["output_tokens"] = 0
 
-        res = route(case["query"], llm_fn=no_llm if keyword_only else None)
+        if base_url:
+            url = base_url.rstrip("/") + "/api/route"
+            req = urllib.request.Request(
+                url,
+                data=json.dumps({"query": case["query"]}).encode("utf-8"),
+                headers={"Content-Type": "application/json"},
+                method="POST",
+            )
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                res = json.loads(resp.read().decode("utf-8"))
+        elif timeout_ms is not None:
+            res = route(case["query"], llm_fn=no_llm if keyword_only else None, timeout_ms=timeout_ms)
+        else:
+            res = route(case["query"], llm_fn=no_llm if keyword_only else None)
+
         cid = res["clip_id"]
         if cid not in valid_ids:
             invalid_ids += 1
@@ -62,6 +84,9 @@ def run_eval(keyword_only: bool = False, dataset_path: Path = GOLDEN_PATH) -> di
             fallbacks += 1
         layers[res["layer"]] += 1
         latencies.append(float(res["latency_ms"]))
+        if "LLM başarısız (" in res.get("reason", ""):
+            err_tag = res["reason"].split("LLM başarısız (", 1)[1].split(")", 1)[0]
+            errors[err_tag] += 1
 
         in_tok = LAST_TOKEN_USAGE["input_tokens"]
         out_tok = LAST_TOKEN_USAGE["output_tokens"]
@@ -81,8 +106,8 @@ def run_eval(keyword_only: bool = False, dataset_path: Path = GOLDEN_PATH) -> di
                 "reason": res["reason"],
             })
 
-        if not keyword_only and res["layer"] == "llm":
-            time.sleep(1.5)
+        if not keyword_only and (res["layer"] == "llm" or "LLM başarısız" in res.get("reason", "")):
+            time.sleep(delay_s)
 
     n = len(cases)
     total_cost = (total_in_tokens * INPUT_PRICE_PER_1M + total_out_tokens * OUTPUT_PRICE_PER_1M) / 1_000_000
@@ -94,6 +119,7 @@ def run_eval(keyword_only: bool = False, dataset_path: Path = GOLDEN_PATH) -> di
         "fallback_pct": round(100.0 * fallbacks / n, 1),
         "fallbacks": fallbacks,
         "layers": {k: round(100.0 * v / n, 1) for k, v in layers.items()},
+        "errors": dict(errors),
         "avg_ms": round(sum(latencies) / n, 2),
         "p95_ms": round(percentile(latencies, 0.95), 2),
         "avg_in_tok": round(total_in_tokens / n, 1),
@@ -108,17 +134,20 @@ def main() -> None:
 
     parser = argparse.ArgumentParser()
     parser.add_argument("--set", choices=["golden", "heldout"], default="golden")
+    parser.add_argument("--delay", type=float, default=1.5)
+    parser.add_argument("--url", default=None)
     args = parser.parse_args()
 
-    if args.set == "heldout":
-        res = run_eval(keyword_only=False, dataset_path=HELDOUT_PATH)
-        print(f"HELDOUT: Top-1: %{res['top1_pct']} ({res['correct']}/{res['n']}) | p95: {res['p95_ms']} ms | layers={res['layers']}")
+    if args.set == "heldout" or args.url:
+        ds = HELDOUT_PATH if args.set == "heldout" else GOLDEN_PATH
+        res = run_eval(keyword_only=False, dataset_path=ds, delay_s=args.delay, base_url=args.url)
+        print(f"{args.set.upper()}: Top-1: %{res['top1_pct']} ({res['correct']}/{res['n']}) | p95: {res['p95_ms']} ms | layers={res['layers']} | errors={res['errors']}")
         for w in res["wrong_cases"]:
             print(f"  WRONG {w['id']}: {w['query']} | beklenen={w['expected']} | gelen={w['got']} | layer={w['layer']}")
         return
 
-    hybrid = run_eval(keyword_only=False, dataset_path=GOLDEN_PATH)
-    kw_only = run_eval(keyword_only=True, dataset_path=GOLDEN_PATH)
+    hybrid = run_eval(keyword_only=False, dataset_path=GOLDEN_PATH, delay_s=args.delay)
+    kw_only = run_eval(keyword_only=True, dataset_path=GOLDEN_PATH, delay_s=0.0)
 
     lines = [
         "# Eval Raporu — `241478003-ilk-yardim`",
