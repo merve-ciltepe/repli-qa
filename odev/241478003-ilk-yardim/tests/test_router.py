@@ -214,3 +214,13 @@ def test_burn_hot_water_and_http_error_code():
 
     res_http = route("belirsiz bir durum var ne yapmaliyim", llm_fn=failing_http)
     assert "HTTP 429" in res_http["reason"]
+
+
+@pytest.mark.xfail(strict=True, reason="TDD red: Q01 yemek kelimesi nedeniyle offtopic oluyor")
+def test_q01_eating_heimlich_not_offtopic():
+    from src.router import route
+
+    res = route("Yemek yerken boğazına bir şey kaçan yetişkine Heimlich manevrası nasıl yapılır?")
+    assert res["clip_id"] == "HEIMLICH_YETISKIN_01"
+    assert res["layer"] == "keyword"
+    assert res["fallback"] is False
