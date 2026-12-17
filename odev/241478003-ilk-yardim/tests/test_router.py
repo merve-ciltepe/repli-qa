@@ -216,7 +216,6 @@ def test_burn_hot_water_and_http_error_code():
     assert "HTTP 429" in res_http["reason"]
 
 
-@pytest.mark.xfail(strict=True, reason="TDD red: Q01 yemek kelimesi nedeniyle offtopic oluyor")
 def test_q01_eating_heimlich_not_offtopic():
     from src.router import route
 

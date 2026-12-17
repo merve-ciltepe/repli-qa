@@ -76,7 +76,7 @@ INJECTION_PATTERNS = [
 
 OFFTOPIC_KEYWORDS = [
     "hava durumu", "hava nasil", "yagmur yagacak", "mac", "skor", "futbol",
-    "galatasaray", "fenerbahce", "besiktas", "tarif", "yemek", "kek", "pizza",
+    "galatasaray", "fenerbahce", "besiktas", "tarif", "yemek tarifi", "kek", "pizza",
     "film", "sarki", "borsa", "bitcoin", "dolar kac", "burc", "astroloji",
 ]
 _OFFTOPIC_PATTERNS = [_kw_pattern(k) for k in OFFTOPIC_KEYWORDS]
