@@ -21,6 +21,15 @@ Katalogdaki 20 ilk yardım konusu + 1 fallback (`FALLBACK_112`) klibi Türk Kız
   ```
 - **TDD Dürüstlük Notu ([NOTES_TDD.md](NOTES_TDD.md)):** `test_empty_input_skips_llm` testi `9225a49` commit'inde kırmızı değildi; boş girdi kontrolü Kod Morgu'dan uyarlanan `router.py`'de zaten vardı. Bu durum eski commit'lere geçip `pytest` çalıştırılarak fark edildi. Telafi olarak 500 karakter sınırı davranışı (`a015f63` kırmızı → `ca16446` yeşil) ve canlıda yakalanan bebek tıkanması hatası (`26f8dc7` kırmızı → `7056f49` yeşil) gerçek kırmızı→yeşil döngüleriyle eklendi.
 
+## Programatik İçerik Katmanı (Slidev + Klip Kartları)
+- **Ne üretiliyor:** [tools/build_slides.py](tools/build_slides.py) betiği, kapak slaytı, Mermaid ile çizilmiş JEV System One karar akış şeması, her klip için 1 slayt (21 klip) ve değerlendirme sonuç slaytından oluşan [slides/slides.md](slides/slides.md) dosyasını üretir. Slidev bu dosyadan statik web sunumunu (`slides/web/`, canlıda `/slides`), [slides/ilk-yardim-sunum.pdf](slides/ilk-yardim-sunum.pdf) belgesini ve arayüzde her klibin altında gösterilen 21 adet `slides/cards/<clip_id>.png` kartını üretir.
+- **Veri kaynağı:** Tüm içerik yalnızca `catalog.json` ve `eval_report.md` dosyalarından okunur; YouTube'dan görsel veya video indirilmez.
+- **Tek komutla yeniden üretim:**
+  ```powershell
+  npm run slides:build
+  ```
+- **Neden generative (üretken) değil:** Şablon + deterministik veri modeliyle çalışır; LLM kesinlikle kullanılmaz. Aynı `catalog.json` ve `eval_report.md` girdisiyle her çalıştırmada bayt düzeyinde birebir aynı çıktı üretilir (`test_build_slides_deterministic`).
+
 ## AI Ajan Beyanı
 
 - **Nerede kullandım:** Google Antigravity'yi (Gemini) git kurulumu, SPEC.md, katalog taslağı, karar motoru, testler, eval koşucusu ve Vercel fonksiyonunu yazmak için; Claude'u ödevi anlamak, adımları planlamak ve ajanın çıktılarını kontrol etmek için kullandım. Konu seçimi, klip doğrulaması ve canlı denemeler bana ait.

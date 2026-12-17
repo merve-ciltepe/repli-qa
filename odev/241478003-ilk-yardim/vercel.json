@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/slides", "destination": "/slides/web/index.html" },
+    { "source": "/slides/", "destination": "/slides/web/index.html" },
+    { "source": "/slides/assets/:path*", "destination": "/slides/web/assets/:path*" }
+  ]
+}
