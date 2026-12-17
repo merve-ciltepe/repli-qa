@@ -89,3 +89,17 @@ def test_bullets_capitalized_and_concise():
             first_alpha = next((ch for ch in b if ch.isalpha()), "")
             assert first_alpha and first_alpha.isupper(), f"Küçük harfle başlayan madde: {b}"
             assert len(b) <= 130, f"Çok uzun madde ({len(b)} krk): {b}"
+
+
+@pytest.mark.xfail(strict=True, reason="TDD red: güncel ilk yardım kılavuzu transkriptleri ve BAYILMA_01 henüz işlenmedi")
+def test_clinical_guidelines_and_bayilma_id():
+    cat = {c["clip_id"]: c for c in json.loads(CATALOG_PATH.read_text(encoding="utf-8"))}
+    assert "BAYILMA_01" in cat
+    assert "-QyeQ0DKdek" not in cat
+    assert "100-120" in cat["CPR_YETISKIN_01"]["transcript"]
+    assert "kuduz" in cat["KOPEK_ISIRMASI_01"]["transcript"].lower()
+    assert "tetanoz" in cat["KOPEK_ISIRMASI_01"]["transcript"].lower()
+    assert "114" in cat["ZEHIRLENME_01"]["transcript"]
+    assert cat["BURUN_KANAMASI_01"]["transcript"].startswith("Baş öne eğilir,")
+    assert "kuvvetlice" in cat["BEBEK_TIKANMA_01"]["transcript"]
+    assert "hafifçe" not in cat["BEBEK_TIKANMA_01"]["transcript"]
