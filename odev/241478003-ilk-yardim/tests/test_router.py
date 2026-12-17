@@ -83,6 +83,26 @@ def test_keyword_layer_without_llm():
     assert res["fallback"] is False
 
 
+@pytest.mark.xfail(strict=True, reason="TDD red: Türkçe ek ve ASCII kural desteği henüz yok")
+def test_turkish_inflections_and_ascii_keyword_routing():
+    from src.router import route
+
+    def should_not_run(_query: str, _candidates: list[dict]) -> dict:
+        raise AssertionError("LLM çağrılmamalıydı")
+
+    expected = [
+        ("Sıcakta uzun süre ayakta duran arkadaşım bayıldı, ilk yardım olarak ne yapayım?", "BAYILMA_01"),
+        ("Çocuğumun burnu aniden kanamaya başladı, başını öne mi eğeyim?", "BURUN_KANAMASI_01"),
+        ("gözüme demir çapağı kaçtı", "GOZE_CISIM_01"),
+        ("bayilmis gibi ama nefesi var yan mi yatirayim", "KOMA_POZISYONU_01"),
+        ("bebeğim boğuluyor", "BEBEK_TIKANMA_01"),
+    ]
+    for q, exp_id in expected:
+        res = route(q, llm_fn=should_not_run)
+        assert res["clip_id"] == exp_id, f"{q} -> {res['clip_id']} != {exp_id}"
+        assert res["layer"] == "keyword"
+
+
 def test_llm_layer_valid_selection():
     from src.router import route
 
@@ -223,3 +243,23 @@ def test_q01_eating_heimlich_not_offtopic():
     assert res["clip_id"] == "HEIMLICH_YETISKIN_01"
     assert res["layer"] == "keyword"
     assert res["fallback"] is False
+
+
+@pytest.mark.xfail(strict=True, reason="TDD red: Türkçe ek ve ASCII kural desteği henüz yok")
+def test_turkish_inflections_and_ascii_keyword_routing():
+    from src.router import route
+
+    def should_not_run(_query: str, _candidates: list[dict]) -> dict:
+        raise AssertionError("LLM çağrılmamalıydı")
+
+    expected = [
+        ("Sıcakta uzun süre ayakta duran arkadaşım bayıldı, ilk yardım olarak ne yapayım?", "BAYILMA_01"),
+        ("Çocuğumun burnu aniden kanamaya başladı, başını öne mi eğeyim?", "BURUN_KANAMASI_01"),
+        ("gözüme demir çapağı kaçtı", "GOZE_CISIM_01"),
+        ("bayilmis gibi ama nefesi var yan mi yatirayim", "KOMA_POZISYONU_01"),
+        ("bebeğim boğuluyor", "BEBEK_TIKANMA_01"),
+    ]
+    for q, exp_id in expected:
+        res = route(q, llm_fn=should_not_run)
+        assert res["clip_id"] == exp_id, f"{q} -> {res['clip_id']} != {exp_id}"
+        assert res["layer"] == "keyword"
