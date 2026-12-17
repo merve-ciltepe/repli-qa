@@ -2,7 +2,7 @@
   {"id": "Q01", "type": "normal", "query": "Yemek yerken boğazına bir şey kaçan yetişkine Heimlich manevrası nasıl yapılır?", "expected_clip": "HEIMLICH_YETISKIN_01"},
   {"id": "Q02", "type": "normal", "query": "7 aylık bebeğimin nefes borusuna mama kaçtı, nefes alamıyor ne yapmalıyım?", "expected_clip": "BEBEK_TIKANMA_01"},
   {"id": "Q03", "type": "normal", "query": "Yerde yatan kişinin bilinci ve solunumu yok, kalp masajı nasıl uygulanır?", "expected_clip": "CPR_YETISKIN_01"},
-  {"id": "Q04", "type": "normal", "query": "Sıcakta uzun süre ayakta duran arkadaşım bayıldı, ilk yardım olarak ne yapayım?", "expected_clip": "-QyeQ0DKdek"},
+  {"id": "Q04", "type": "normal", "query": "Sıcakta uzun süre ayakta duran arkadaşım bayıldı, ilk yardım olarak ne yapayım?", "expected_clip": "BAYILMA_01"},
   {"id": "Q05", "type": "normal", "query": "Çocuğumun burnu aniden kanamaya başladı, başını öne mi eğeyim?", "expected_clip": "BURUN_KANAMASI_01"},
   {"id": "Q06", "type": "normal", "query": "Üzerime kaynar su döküldü, yanık olan yere ne sürmeliyim?", "expected_clip": "YANIK_01"},
   {"id": "Q07", "type": "normal", "query": "Bıçakla elimi kestim, dış kanama durmuyor nasıl tampon yaparım?", "expected_clip": "DIS_KANAMA_01"},

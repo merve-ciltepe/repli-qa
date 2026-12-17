@@ -91,7 +91,6 @@ def test_bullets_capitalized_and_concise():
             assert len(b) <= 130, f"Çok uzun madde ({len(b)} krk): {b}"
 
 
-@pytest.mark.xfail(strict=True, reason="TDD red: güncel ilk yardım kılavuzu transkriptleri ve BAYILMA_01 henüz işlenmedi")
 def test_clinical_guidelines_and_bayilma_id():
     cat = {c["clip_id"]: c for c in json.loads(CATALOG_PATH.read_text(encoding="utf-8"))}
     assert "BAYILMA_01" in cat

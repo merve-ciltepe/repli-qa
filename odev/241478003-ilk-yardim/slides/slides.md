@@ -61,7 +61,7 @@ flowchart LR
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
 - Bebek kol üzerine yüzüstü ve başı gövdeden aşağıda tutulur
-- El bileğinin iç kısmıyla kürek kemikleri arasına 5 kez hafifçe vurulur
+- El bileğinin iç kısmıyla kürek kemikleri arasına 5 kez kuvvetlice vurulur
 - Baş kavranarak sırtüstü çevrilir, 5 kez iki parmakla göğüs kemiği alt kısmından baskı uygulanır
 
 </div>
@@ -83,8 +83,8 @@ flowchart LR
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
 - Sert zemine sırtüstü yatırılıp bilinç ve 10 saniye bak-dinle-hisset solunum kontrolü yapılır
-- Solunum yoksa 112 aratılır
-- Dakikada 100 bası hızıyla göğüs kemiği 5 cm çökecek şekilde 30 göğüs basısı ve suni solunum uygulanır
+- Solunum yoksa 112 aratılır, dakikada 100-120 bası hızıyla
+- Göğüs kemiği 5-6 cm çökecek şekilde 30 göğüs basısı ve 2 kurtarıcı solunum uygulanır
 
 </div>
 </div>
@@ -96,7 +96,7 @@ flowchart LR
 
 ---
 
-<!-- clip_id: -QyeQ0DKdek -->
+<!-- clip_id: BAYILMA_01 -->
 <div class="flex flex-col justify-between h-full py-2">
 <div>
 
@@ -112,7 +112,7 @@ flowchart LR
 </div>
 <div>
 <div class="bg-red-600 text-white font-semibold text-center py-2.5 px-4 rounded-lg mb-3">Ciddi durumda 112'yi ara</div>
-<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>-QyeQ0DKdek</code> · Video ID: <code>-QyeQ0DKdek</code> (0s–45s, 45 sn) · elle doğrulandı</span><span>Etiketler: bayılma, baş dönmesi, şok pozisyonu, bacak kaldırma, bilinç · <a href="https://www.youtube.com/watch?v=-QyeQ0DKdek">Kaynak</a></span></div>
+<div class="text-xs text-gray-500 flex flex-wrap justify-between gap-2 border-t border-gray-200 pt-2"><span><code>BAYILMA_01</code> · Video ID: <code>-QyeQ0DKdek</code> (0s–45s, 45 sn) · elle doğrulandı</span><span>Etiketler: bayılma, baş dönmesi, şok pozisyonu, bacak kaldırma, bilinç · <a href="https://www.youtube.com/watch?v=-QyeQ0DKdek">Kaynak</a></span></div>
 </div>
 </div>
 
@@ -126,7 +126,7 @@ flowchart LR
 
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
-- Burun kanatları iki parmakla 5 dakika sıkılır
+- Baş öne eğilir, burun kanatları iki parmakla 5 dakika sıkılır
 - Kanama durmuyorsa en yakın sağlık kuruluşuna sevki sağlanır
 
 </div>
@@ -213,9 +213,9 @@ flowchart LR
 
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
-- Burkulma eklem yüzeylerinin anlık olarak ayrılmasıdır
-- Burkulan bölgede ağrı, kızarıklık
-- Şişlik ve geçici işlev kaybı görülür, bölge sabitlenip soğuk uygulanır
+- Burkulmada eklemi tutan bağlar zorlanır veya kısmen yırtılır
+- Bölgede ağrı, şişlik, morarma ve hareket kısıtlılığı görülür
+- Bölge hareket ettirilmez, sabitlenir, soğuk uygulanır ve yüksekte tutulur
 
 </div>
 </div>
@@ -279,9 +279,9 @@ flowchart LR
 
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
-- Kedi veya köpek ısırmasında hafif yaralanmalarda yara 5 dakika süreyle sabun ve soğuk su ile yıkanır
-- Üzeri temiz bezle kapatılır
+- Kedi veya köpek ısırmasında hafif yaralanmalarda yara 5 dakika süreyle sabun ve soğuk su ile yıkanır, üzeri temiz bezle kapatılır
 - Ciddi yaralanma veya kanamada temiz bezle bası uygulanır
+- Kuduz ve tetanoz riski nedeniyle her ısırıkta mutlaka sağlık kuruluşuna başvurulur
 
 </div>
 </div>
@@ -301,9 +301,9 @@ flowchart LR
 
 <div class="text-xl leading-relaxed mt-6 space-y-3">
 
-- Ağız ve eller su ve sabunla yıkanır
-- Özellikle yakıcı madde alındıysa hasta asla kusturulmaz
+- Ağız ve eller su ve sabunla yıkanır, özellikle yakıcı madde alındıysa hasta asla kusturulmaz
 - Bilinç kaybında koma pozisyonu verilip 112 aranır
+- Ulusal Zehir Danışma Merkezi 114 aranarak bilgi alınır
 
 </div>
 </div>
@@ -492,13 +492,13 @@ flowchart LR
 
 # Değerlendirme Sonuçları (`eval_report.md`)
 
-- **Top-1 Doğruluk:** %68.8 (22 / 32)
-- **Ortalama Gecikme:** 1106.77 ms · **p95 Gecikme:** 2819.16 ms
-- **Sorgu Başına Maliyet:** $0.000112
+- **Top-1 Doğruluk:** %71.9 (23 / 32)
+- **Ortalama Gecikme:** 1255.61 ms · **p95 Gecikme:** 3438.3 ms
+- **Sorgu Başına Maliyet:** $0.000130
 
 ## Yalnızca Anahtar Kelime vs. Kural + LLM
 
 | Yöntem | Top-1 Doğruluk | Ortalama Gecikme | p95 Gecikme | Sorgu Başına Maliyet |
 |---|---:|---:|---:|---:|
-| Yalnızca Anahtar Kelime | %62.5 | 3.5 ms | 8.98 ms | $0.000000 |
-| Kural + LLM | %68.8 | 1106.77 ms | 2819.16 ms | $0.000112 |
+| Yalnızca Anahtar Kelime | %62.5 | 3.53 ms | 6.97 ms | $0.000000 |
+| Kural + LLM | %71.9 | 1255.61 ms | 3438.3 ms | $0.000130 |

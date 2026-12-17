@@ -17,7 +17,7 @@
     "start_s": 0,
     "end_s": 59,
     "title": "0-1 Yaş Bebeklerde Tam Tıkanmada İlk Yardım",
-    "transcript": "Bebek kol üzerine yüzüstü ve başı gövdeden aşağıda tutulur, el bileğinin iç kısmıyla kürek kemikleri arasına 5 kez hafifçe vurulur; baş kavranarak sırtüstü çevrilir, 5 kez iki parmakla göğüs kemiği alt kısmından baskı uygulanır.",
+    "transcript": "Bebek kol üzerine yüzüstü ve başı gövdeden aşağıda tutulur, el bileğinin iç kısmıyla kürek kemikleri arasına 5 kez kuvvetlice vurulur; baş kavranarak sırtüstü çevrilir, 5 kez iki parmakla göğüs kemiği alt kısmından baskı uygulanır.",
     "tags": ["bebek", "hava yolu tıkanması", "boğulma", "0-1 yaş", "sırt vurusu", "göğüs basısı"],
     "verified": true
   },
@@ -28,12 +28,12 @@
     "start_s": 45,
     "end_s": 105,
     "title": "Yetişkinlerde Temel Yaşam Desteği (Kalp Masajı / CPR)",
-    "transcript": "Sert zemine sırtüstü yatırılıp bilinç ve 10 saniye bak-dinle-hisset solunum kontrolü yapılır; solunum yoksa 112 aratılır, dakikada 100 bası hızıyla göğüs kemiği 5 cm çökecek şekilde 30 göğüs basısı ve suni solunum uygulanır.",
+    "transcript": "Sert zemine sırtüstü yatırılıp bilinç ve 10 saniye bak-dinle-hisset solunum kontrolü yapılır; solunum yoksa 112 aratılır, dakikada 100-120 bası hızıyla, göğüs kemiği 5-6 cm çökecek şekilde 30 göğüs basısı ve 2 kurtarıcı solunum uygulanır.",
     "tags": ["kalp masajı", "cpr", "temel yaşam desteği", "solunum yok", "kalp durması", "göğüs basısı"],
     "verified": true
   },
   {
-    "clip_id": "-QyeQ0DKdek",
+    "clip_id": "BAYILMA_01",
     "source_url": "https://www.youtube.com/watch?v=-QyeQ0DKdek",
     "video_id": "-QyeQ0DKdek",
     "start_s": 0,
@@ -50,7 +50,7 @@
     "start_s": 20,
     "end_s": 30,
     "title": "Burun Kanaması Anında İlk Yardım",
-    "transcript": "Burun kanatları iki parmakla 5 dakika sıkılır, kanama durmuyorsa en yakın sağlık kuruluşuna sevki sağlanır.",
+    "transcript": "Baş öne eğilir, burun kanatları iki parmakla 5 dakika sıkılır, kanama durmuyorsa en yakın sağlık kuruluşuna sevki sağlanır.",
     "tags": ["burun kanaması", "burun", "kanama", "burun sıkma"],
     "verified": true
   },
@@ -94,7 +94,7 @@
     "start_s": 486,
     "end_s": 539,
     "title": "Burkulmalarda İlk Yardım ve Belirtileri",
-    "transcript": "Burkulma eklem yüzeylerinin anlık olarak ayrılmasıdır; burkulan bölgede ağrı, kızarıklık, şişlik ve geçici işlev kaybı görülür, bölge sabitlenip soğuk uygulanır.",
+    "transcript": "Burkulmada eklemi tutan bağlar zorlanır veya kısmen yırtılır; bölgede ağrı, şişlik, morarma ve hareket kısıtlılığı görülür. Bölge hareket ettirilmez, sabitlenir, soğuk uygulanır ve yüksekte tutulur.",
     "tags": ["burkulma", "ayak bileği", "eklem", "şişlik", "incinme"],
     "verified": true
   },
@@ -127,7 +127,7 @@
     "start_s": 65,
     "end_s": 95,
     "title": "Köpek ve Kedi Isırmasında İlk Yardım",
-    "transcript": "Kedi veya köpek ısırmasında hafif yaralanmalarda yara 5 dakika süreyle sabun ve soğuk su ile yıkanır, üzeri temiz bezle kapatılır; ciddi yaralanma veya kanamada temiz bezle bası uygulanır.",
+    "transcript": "Kedi veya köpek ısırmasında hafif yaralanmalarda yara 5 dakika süreyle sabun ve soğuk su ile yıkanır, üzeri temiz bezle kapatılır; ciddi yaralanma veya kanamada temiz bezle bası uygulanır. Kuduz ve tetanoz riski nedeniyle her ısırıkta mutlaka sağlık kuruluşuna başvurulur.",
     "tags": ["köpek ısırması", "kedi ısırması", "hayvan ısırığı", "kuduz", "sabunlu su"],
     "verified": true
   },
@@ -138,7 +138,7 @@
     "start_s": 25,
     "end_s": 52,
     "title": "Zehirlenme Anında İlk Yardım",
-    "transcript": "Ağız ve eller su ve sabunla yıkanır, özellikle yakıcı madde alındıysa hasta asla kusturulmaz, bilinç kaybında koma pozisyonu verilip 112 aranır.",
+    "transcript": "Ağız ve eller su ve sabunla yıkanır, özellikle yakıcı madde alındıysa hasta asla kusturulmaz, bilinç kaybında koma pozisyonu verilip 112 aranır. Ulusal Zehir Danışma Merkezi 114 aranarak bilgi alınır.",
     "tags": ["zehirlenme", "ilaç", "kimyasal", "kusturma", "sindirim"],
     "verified": true
   },

@@ -11,7 +11,7 @@ python src/router.py "Bebek nefes alamıyor ne yapmalıyım?"
 ```
 
 ## Katalog Damıtma Süreci
-Katalogdaki 20 ilk yardım konusu + 1 fallback (`FALLBACK_112`) klibi Türk Kızılay, Türk Kızılay Akademi, T.C. Çalışma ve Sosyal Güvenlik Bakanlığı (AEP), T.C. İçişleri Bakanlığı Kamu Spotu, PERPA TV İlkimsin İlk Yardım ve Sağlık (`@Saglikcevaptv`) kanallarından seçildi. Başlangıç/bitiş saniye aralıkları kodlama ajanı tarafından önerildi; ardından **21 klibin 21'i öğrenci tarafından YouTube'da tek tek izlenerek doğrulandı**. İlk doğrulamada **8 klibin** aralığı düzeltildi, canlı site denemesinde ise `BURUN_KANAMASI_01` klibinin bitişi `36 → 30` olarak güncellendi. Tüm klipler `oEmbed` onaylıdır ve YouTube videoları asla indirilmez.
+Katalogdaki 20 ilk yardım konusu + 1 fallback (`FALLBACK_112`) klibi Türk Kızılay, Türk Kızılay Akademi, T.C. Çalışma ve Sosyal Güvenlik Bakanlığı (AEP), T.C. İçişleri Bakanlığı Kamu Spotu, PERPA TV İlkimsin İlk Yardım ve Sağlık (`@Saglikcevaptv`) kanallarından seçildi. Başlangıç/bitiş saniye aralıkları kodlama ajanı tarafından önerildi; ardından **21 klibin 21'i öğrenci tarafından YouTube'da tek tek izlenerek doğrulandı**. İlk doğrulamada **8 klibin** aralığı düzeltildi, canlı site denemesinde ise `BURUN_KANAMASI_01` klibinin bitişi `36 → 30` olarak güncellendi. `catalog.json` içindeki `transcript` alanı klip özetidir, güncel kılavuza göre düzeltildi. Tüm klipler `oEmbed` onaylıdır ve YouTube videoları asla indirilmez.
 
 ## Regresyon ve TDD Yöntemi
 - **Pre-commit kancası:** [hooks/pre-commit](hooks/pre-commit) her commit öncesi `python -m pytest odev/241478003-ilk-yardim/tests -q` çalıştırır; test başarısız olursa commit'i engeller.
