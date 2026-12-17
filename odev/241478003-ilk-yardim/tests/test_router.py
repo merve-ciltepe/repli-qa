@@ -243,3 +243,20 @@ def test_q01_eating_heimlich_not_offtopic():
     assert res["layer"] == "keyword"
     assert res["fallback"] is False
 
+
+@pytest.mark.xfail(strict=True, reason="TDD red: ThreadPoolExecutor wait=True nedeniyle 2100 ms aşılıyor")
+def test_slow_llm_respects_total_2100ms_budget():
+    import time
+    from src.router import route
+
+    def slow_llm(_query: str, _candidates: list[dict]) -> dict:
+        time.sleep(3.5)
+        return {"clip_id": "KOMA_POZISYONU_01", "confidence": 0.9, "reason": "yavaş"}
+
+    t0 = time.perf_counter()
+    res = route("belirsiz bir durum oldu ne yapmaliyim", llm_fn=slow_llm)
+    elapsed_ms = (time.perf_counter() - t0) * 1000
+    assert elapsed_ms <= 2100, f"Toplam süre 2100 ms'yi aştı: {elapsed_ms:.1f} ms"
+    assert res["latency_ms"] <= 2100
+    assert res["clip_id"] == "FALLBACK_112"
+
