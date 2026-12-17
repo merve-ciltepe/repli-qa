@@ -17,6 +17,7 @@ sys.path.insert(0, str(ROOT))
 from src.router import FALLBACK_ID, LAST_TOKEN_USAGE, load_catalog, route
 
 GOLDEN_PATH = ROOT / "tests" / "golden_eval.json"
+HELDOUT_PATH = ROOT / "tests" / "heldout_eval.json"
 REPORT_PATH = ROOT / "eval_report.md"
 
 # Google AI Studio / Gemini Developer API liste fiyatı (gemini-3.5-flash-lite)
@@ -32,8 +33,8 @@ def percentile(values: list[float], p: float) -> float:
     return s[idx]
 
 
-def run_eval(keyword_only: bool = False) -> dict:
-    cases = json.loads(GOLDEN_PATH.read_text(encoding="utf-8"))
+def run_eval(keyword_only: bool = False, dataset_path: Path = GOLDEN_PATH) -> dict:
+    cases = json.loads(dataset_path.read_text(encoding="utf-8"))
     catalog = load_catalog()
     valid_ids = set(catalog.keys())
 
@@ -103,8 +104,21 @@ def run_eval(keyword_only: bool = False) -> dict:
 
 
 def main() -> None:
-    hybrid = run_eval(keyword_only=False)
-    kw_only = run_eval(keyword_only=True)
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--set", choices=["golden", "heldout"], default="golden")
+    args = parser.parse_args()
+
+    if args.set == "heldout":
+        res = run_eval(keyword_only=False, dataset_path=HELDOUT_PATH)
+        print(f"HELDOUT: Top-1: %{res['top1_pct']} ({res['correct']}/{res['n']}) | p95: {res['p95_ms']} ms | layers={res['layers']}")
+        for w in res["wrong_cases"]:
+            print(f"  WRONG {w['id']}: {w['query']} | beklenen={w['expected']} | gelen={w['got']} | layer={w['layer']}")
+        return
+
+    hybrid = run_eval(keyword_only=False, dataset_path=GOLDEN_PATH)
+    kw_only = run_eval(keyword_only=True, dataset_path=GOLDEN_PATH)
 
     lines = [
         "# Eval Raporu — `241478003-ilk-yardim`",

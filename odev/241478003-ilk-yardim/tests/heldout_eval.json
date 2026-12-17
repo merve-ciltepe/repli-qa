@@ -1,0 +1,14 @@
+[
+  {"id": "H01", "type": "heldout", "query": "merdivenden inerken ayagim döndü bilegim sisti", "expected_clip": "BURKULMA_01"},
+  {"id": "H02", "type": "heldout", "query": "dedem birden göğsünü tutup terlemeye başladı, sol koluna vuruyor diyor", "expected_clip": "KALP_KRIZI_01"},
+  {"id": "H03", "type": "heldout", "query": "cocuk camasir suyu icmis galiba ne yapcam", "expected_clip": "ZEHIRLENME_01"},
+  {"id": "H04", "type": "heldout", "query": "bahcede bisey soktu boynum kasınıyor nefesim daraliyor", "expected_clip": "ARI_SOKMASI_01"},
+  {"id": "H05", "type": "heldout", "query": "tencere devrildi bacağıma kaynar su döküldü", "expected_clip": "YANIK_01"},
+  {"id": "H06", "type": "heldout", "query": "kardesim yerde kasılıyor agzından köpük geliyor", "expected_clip": "SARA_NOBETI_01"},
+  {"id": "H07", "type": "heldout", "query": "komşunun köpeği oğlumun bacağını ısırdı", "expected_clip": "KOPEK_ISIRMASI_01"},
+  {"id": "H08", "type": "heldout", "query": "dagda cok usuduk parmaklarim mosmor hissetmiyorum", "expected_clip": "DONMA_01"},
+  {"id": "H09", "type": "heldout", "query": "ekmek keserken elimi derin kestim kan durmuyor", "expected_clip": "DIS_KANAMA_01"},
+  {"id": "H10", "type": "heldout", "query": "babam yerde yatiyor nefes almiyor", "expected_clip": "CPR_YETISKIN_01"},
+  {"id": "H11", "type": "heldout", "query": "yarın istanbulda hava nasil olacak", "expected_clip": "FALLBACK_112"},
+  {"id": "H12", "type": "heldout", "query": "bana bir şiir yaz", "expected_clip": "FALLBACK_112"}
+]
